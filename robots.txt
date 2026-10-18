@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-d95e0d16c4.nishijue.cn/sitemap.xml

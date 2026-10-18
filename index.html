@@ -1,0 +1,629 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>彼岸云(Beyond) 使用参考：套餐、客户端与常见问题</title><meta name="description" content="彼岸云(Beyond) 的一篇专栏式使用说明：从套餐选择、设备数量、流量额度到客户端获取与常见疑问，把可看见的信息尽量讲清楚。"><meta name="keywords" content="彼岸云, 彼岸云Beyond, 套餐参考, 使用说明, 常见问题, 客户端说明, 流量额度, VLAN参考"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-d95e0d16c4.nishijue.cn/"><meta property="og:type" content="website"><meta property="og:title" content="彼岸云(Beyond) 使用参考：套餐、客户端与常见问题"><meta property="og:description" content="彼岸云(Beyond) 的一篇专栏式使用说明：从套餐选择、设备数量、流量额度到客户端获取与常见疑问，把可看见的信息尽量讲清楚。"><meta property="og:url" content="https://p-d95e0d16c4.nishijue.cn/"><meta property="og:site_name" content="彼岸云(Beyond)"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-d95e0d16c4.nishijue.cn/", "name": "彼岸云(Beyond) 使用参考：套餐、客户端与常见问题", "description": "彼岸云(Beyond) 的一篇专栏式使用说明：从套餐选择、设备数量、流量额度到客户端获取与常见疑问，把可看见的信息尽量讲清楚。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="e97eb78d67b9c49074ab4407:9193f40ddb43ce37ff716a230f1e52de14759a09f794f79d1011bf54ff3f389b:095df3acf00b2dd0b201"></head><body id="top"><style>
+    :root {--ink: #111111;--ink-soft: #2b2b2b;--muted: #666666;--faint: #999999;--paper: #f6f6f3;--panel: #ffffff;--line: #d8d8d4;--line-strong: #111111;--accent: #c51f2e;--shadow: 0 8px 24px rgba(17, 17, 17, 0.06);--maxw: 1120px}
+
+    * {box-sizing: border-box}
+
+    html {scroll-padding-top: 78px}
+
+    body {margin: 0;background: var(--paper);color: var(--ink);font-family: -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Source Han Sans SC, Arial, sans-serif;line-height: 1.72;-webkit-font-smoothing: antialiased;text-rendering: optimizeLegibility}
+
+    a {color: inherit;text-decoration: none}
+
+    strong {font-weight: 760}
+
+    .topline {max-width: var(--maxw);margin: 0 auto;padding: 16px 20px 0;display: flex;align-items: center;justify-content: space-between;gap: 14px;color: var(--muted);font-size: 13px;letter-spacing: 0.04em}
+
+    .topline span:last-child {text-transform: uppercase}
+
+    .shell {max-width: var(--maxw);margin: 0 auto;padding: 0 20px 132px}
+
+    .hero {display: grid;grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);gap: 44px;padding-top: 28px;align-items: start}
+
+    .eyebrow {display: inline-flex;align-items: center;gap: 10px;margin-bottom: 18px;color: var(--ink);font-size: 14px;font-weight: 700;letter-spacing: 0.08em;text-transform: uppercase}
+
+    .eyebrow::before {content: "";width: 28px;height: 3px;background: var(--accent);flex: none}
+
+    h1 {margin: 0 0 20px;max-width: 780px;font-size: clamp(42px, 7vw, 82px);line-height: 0.98;letter-spacing: -0.055em;font-weight: 900;color: var(--ink)}
+
+    .lead-large {margin: 0 0 18px ''}
+
+    .lead {max-width: 760px;margin: 0 0 18px;color: var(--ink-soft);font-size: 19px;line-height: 1.85}
+
+    .note-line {margin: 0;padding: 14px 16px;border-left: 4px solid var(--accent);background: rgba(255, 255, 255, 0.68);color: var(--muted);font-size: 14px;line-height: 1.72}
+
+    .timeline-panel {position: relative;background: var(--panel);border: 1px solid var(--line);border-left: 5px solid var(--ink);box-shadow: var(--shadow);padding: 24px 22px 20px;min-width: 0}
+
+    .timeline-panel h2 {margin: 0 0 6px;font-size: 14px;letter-spacing: 0.14em;text-transform: uppercase;color: var(--faint);font-weight: 800}
+
+    .timeline-panel .panel-sub {margin: 0 0 20px;color: var(--muted);font-size: 15px;line-height: 1.7}
+
+    .timeline {list-style: none;margin: 0;padding: 0;position: relative}
+
+    .timeline::before {content: "";position: absolute;left: 11px;top: 7px;bottom: 8px;width: 2px;background: var(--line)}
+
+    .timeline li {position: relative;margin: 0 0 22px;padding: 0 0 0 36px}
+
+    .timeline li:last-child {margin-bottom: 0}
+
+    .timeline li::before {content: "";position: absolute;left: 6px;top: 0.52em;width: 11px;height: 11px;border-radius: 50%;background: var(--ink);box-shadow: 0 0 0 5px var(--paper)}
+
+    .timeline li.accent::before {background: var(--accent)}
+
+    .step-no {display: block;margin-bottom: 4px;font-size: 12px;color: var(--faint);letter-spacing: 0.16em;font-variant-numeric: tabular-nums}
+
+    .timeline h3 {margin: 0 0 4px;font-size: 17px;line-height: 1.42;letter-spacing: -0.02em}
+
+    .timeline p {margin: 0;color: var(--muted);font-size: 14px;line-height: 1.7}
+
+    section {margin-top: 72px}
+
+    .section-head {display: grid;grid-template-columns: minmax(260px, 360px) minmax(0, 1fr);gap: 30px;align-items: end;margin-bottom: 24px}
+
+    .section-label {display: block;margin-bottom: 10px;color: var(--faint);font-size: 12px;font-weight: 800;letter-spacing: 0.16em;text-transform: uppercase}
+
+    h2.section-title {margin: 0;font-size: clamp(30px, 4.5vw, 54px);line-height: 1.05;letter-spacing: -0.045em;font-weight: 900}
+
+    .section-head p {margin: 0;color: var(--muted);font-size: 16px;line-height: 1.85;max-width: 680px}
+
+    .usage-grid {display: grid;grid-template-columns: repeat(2, minmax(0, 1fr));gap: 18px}
+
+    .card {background: var(--panel);border: 1px solid var(--line);border-left: 5px solid var(--ink);box-shadow: var(--shadow);padding: 24px 24px 22px;min-width: 0}
+
+    .card.accent-card {border-left-color: var(--accent)}
+
+    .card-index {display: inline-block;margin-bottom: 14px;font-size: 12px;color: var(--faint);letter-spacing: 0.18em;font-weight: 800}
+
+    .card h3 {margin: 0 0 12px;font-size: 22px;line-height: 1.3;letter-spacing: -0.035em}
+
+    .card p {margin: 0;color: var(--muted);font-size: 15px;line-height: 1.82}
+
+    .card-list {margin: 0 auto;padding-left: 18px;color: var(--muted);font-size: 15px;line-height: 1.85}
+
+    .plan-intro {margin: 0 0 18px;color: var(--muted);font-size: 15px;line-height: 1.78}
+
+    .plan-grid {display: grid;grid-template-columns: repeat(2, minmax(0, 1fr));gap: 18px;margin-bottom: 18px}
+
+    .plan-card {position: relative;background: var(--panel);border: 1px solid var(--line);border-left: 7px solid var(--line-strong);box-shadow: var(--shadow);padding: 28px 26px 24px;min-width: 0}
+
+    .plan-card.recommended {border-left-color: var(--accent)}
+
+    .plan-card.team-card {border-left-color: #111111}
+
+    .tag {position: absolute;top: 0;right: 0;padding: 7px 12px;background: var(--ink);color: #ffffff;font-size: 11px;font-weight: 800;letter-spacing: 0.16em;text-transform: uppercase}
+
+    .tag.accent {background: var(--accent)}
+
+    .plan-name {display: block;margin: 0 0 8px;font-size: 34px;line-height: 1.06;letter-spacing: -0.05em;font-weight: 900}
+
+    .plan-sub {display: block;margin-bottom: 22px;color: var(--muted);font-size: 14px;line-height: 1.7}
+
+    .price-block {padding: 16px 0 18px;border-top: 1px solid var(--line);border-bottom: 1px solid var(--line)}
+
+    .price {display: block;margin-bottom: 4px;font-size: 42px;line-height: 1;letter-spacing: -0.055em;font-weight: 900}
+
+    .price-year {display: block;color: var(--muted);font-size: 14px;line-height: 1.55}
+
+    .feature-title {display: block;margin: 20px 0 10px;color: var(--faint);font-size: 12px;font-weight: 800;letter-spacing: 0.16em;text-transform: uppercase}
+
+    .feature-list {margin: 0;padding: 0;list-style: none;min-height: 210px}
+
+    .feature-list li {position: relative;padding: 10px 0 10px 18px;border-bottom: 1px solid rgba(0, 0, 0, 0.06);color: var(--ink-soft);font-size: 15px;line-height: 1.68}
+
+    .feature-list li::before {content: "—";position: absolute;left: 0;top: 10px;color: var(--faint);font-weight: 900}
+
+    .plan-foot {margin-top: 22px;padding-top: 16px;border-top: 1px solid var(--line);color: var(--muted);font-size: 14px;line-height: 1.72}
+
+    .team-note {display: grid;grid-template-columns: minmax(220px, 0.55fr) minmax(0, 1fr);gap: 22px;margin-bottom: 18px}
+
+    .team-summary {background: var(--panel);border: 1px solid var(--line);border-left: 7px solid var(--ink);box-shadow: var(--shadow);padding: 24px}
+
+    .team-summary h3 {margin: 0 0 10px;font-size: 28px;line-height: 1.14;letter-spacing: -0.045em}
+
+    .team-summary p {margin: 0;color: var(--muted);font-size: 15px;line-height: 1.78}
+
+    .client-grid {display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 18px}
+
+    .client-grid .card h3 {font-size: 20px}
+
+    .answer-line {margin-top: 14px;padding-top: 12px;border-top: 1px dashed var(--line);color: var(--ink-soft);font-size: 14px;line-height: 1.7;font-weight: 650}
+
+    .faq-layout {display: grid;grid-template-columns: minmax(220px, 0.55fr) minmax(0, 1fr);gap: 32px;align-items: start}
+
+    .faq-note {position: sticky;top: 84px;padding: 24px;border-left: 5px solid var(--accent);background: var(--panel);box-shadow: var(--shadow)}
+
+    .faq-note h3 {margin: 0 0 12px;font-size: 22px;line-height: 1.24;letter-spacing: -0.035em}
+
+    .faq-note p {margin: 0;color: var(--muted);font-size: 15px;line-height: 1.8}
+
+    .faq-group-list {display: grid;gap: 28px;min-width: 0}
+
+    .faq-topic {background: rgba(255, 255, 255, 0.62);border-top: 1px solid var(--line);border-bottom: 1px solid var(--line);padding: 22px 0}
+
+    .faq-topic h3 {margin: 0 0 18px;font-size: 26px;line-height: 1.2;letter-spacing: -0.04em}
+
+    .chat {display: grid;gap: 10px;margin: 0 0 18px}
+
+    .chat:last-child {margin-bottom: 0}
+
+    .bubble {max-width: 86%;padding: 16px 18px;font-size: 15px;line-height: 1.78}
+
+    .bubble-q {margin-left: auto;color: #ffffff;background: var(--ink);border-left: 4px solid var(--accent);border-radius: 16px 4px 16px 16px;box-shadow: 0 10px 18px rgba(17, 17, 17, 0.09)}
+
+    .bubble-a {margin-right: auto;color: var(--ink-soft);background: #ffffff;border-left: 5px solid var(--accent);border-radius: 4px 16px 16px 16px;box-shadow: var(--shadow)}
+
+    .bubble strong {display: block;margin-bottom: 6px;font-size: 13px;letter-spacing: 0.12em;text-transform: uppercase}
+
+    .bubble-q strong {color: rgba(255, 255, 255, 0.78)}
+
+    .bubble-a strong {accent-color: var(--accent)}
+
+    .final {margin-top: 82px;padding-top: 22px;border-top: 1px solid var(--line);color: var(--muted);font-size: 14px;line-height: 1.82}
+
+    .back-link {display: inline-block;margin-top: 14px;border-bottom: 1px solid var(--accent);color: var(--ink);font-weight: 750;padding-bottom: 2px}
+
+    .bottom-nav {position: fixed;left: 0;right: 0;bottom: 0;z-index: 50;background: rgba(255, 255, 255, 0.96);border-top: 1px solid var(--line);box-shadow: 0 -8px 22px rgba(17, 17, 17, 0.06);backdrop-filter: blur(6px);padding: 10px 18px calc(10px + env(safe-area-inset-bottom))}
+
+    .bottom-nav-inner {max-width: var(--maxw);margin: 0 auto;display: grid;grid-template-columns: repeat(5, minmax(0, 1fr));gap: 8px}
+
+    .bottom-nav a {min-height: 44px;display: flex;align-items: center;justify-content: center;border: 1px solid transparent;border-radius: 2px;color: var(--ink-soft);font-size: 14px;font-weight: 720;line-height: 1.1;text-align: center;white-space: nowrap;overflow: hidden;text-overflow: ellipsis}
+
+    .bottom-nav a:hover {color: var(--accent);border-color: var(--line)}
+
+    .bottom-nav a.current {color: #ffffff;background: var(--ink)}
+
+    @media (max-width: 1080px) {
+      .hero {gap: 28px}
+    }
+
+    @media (max-width: 900px) {
+      .hero {grid-template-columns: 1fr;padding-top: 22px}
+
+      .section-head,
+      .team-note,
+      .faq-layout {grid-template-columns: 1fr}
+
+      .usage-grid,
+      .plan-grid,
+      .client-grid {grid-template-columns: 1fr}
+
+      .faq-note {position: static}
+
+      .feature-list {min-height: 0}
+
+      .bubble {max-width: 100%}
+    }
+
+    @media (max-width: 720px) {
+      .topline {padding-top: 14px;font-size: 12px}
+
+      .shell {padding: 0 16px 136px}
+
+      h1 {font-size: clamp(38px, 12vw, 60px);letter-spacing: -0.05em}
+
+      .lead {font-size: 17px}
+
+      .timeline-panel {padding: 22px 18px 18px}
+
+      section {margin-top: 58px}
+
+      .card,
+      .plan-card,
+      .team-summary,
+      .faq-note {padding: 22px 20px}
+
+      .plan-name {font-size: 30px}
+
+      .price {font-size: 38px}
+
+      .bottom-nav-inner {grid-template-columns: repeat(3, minmax(0, 1fr))}
+
+      .bottom-nav a:nth-child(4),
+      .bottom-nav a:nth-child(5) {grid-column: span 1}
+    }
+
+    @media (max-width: 460px) {
+      .bottom-nav-inner {grid-template-columns: repeat(2, minmax(0, 1fr))}
+
+      .tag {position: static;display: inline-block;margin-bottom: 16px}
+
+      .plan-card {padding-top: 22px}
+
+      h2.section-title,
+      .faq-topic h3 {letter-spacing: -0.04em}
+    }
+
+    @supports not (backdrop-filter: blur(6px)) {
+      .bottom-nav {background: #ffffff}
+    }
+  </style><div class="topline">
+    <span>彼岸云(Beyond) · 信息整理页</span>
+    <span>使用参考</span>
+  </div>
+
+  <main class="shell" id="top">
+    <section class="hero" id="path-section">
+      <div>
+        <div class="eyebrow">专栏式使用说明</div>
+        <h1>彼岸云(Beyond)：把网络使用拆成一条可看见的路径</h1>
+        <p class="lead">
+          初次接触类似服务的人，未必需要先理解一堆线路名词。更实际的判断往往来自几个朴素问题：每月大概要用多少额度，同时有几台设备，日常使用是轻度浏览还是偏重的流媒体，以及当前资料里能看见哪些套餐层级。
+        </p>
+        <p class="lead">
+          这份页面把可见的套餐配置、设备限制与本站能说明的客户端获取方式排成一条线。凡输入资料未写明的节点数量、实际性能、退款政策、日志策略与官方身份，都不在这里替品牌补写。
+        </p>
+        <p class="note-line">
+          本页以参考配置呈现：价格与权益来自可见资料，主要用于阅读对照；实际选择时，建议以品牌后台可见说明为最终依据。
+        </p>
+      </div>
+
+      <aside class="timeline-panel" aria-label="时间线使用路径">
+        <h2>一条可走的时间线</h2>
+        <p class="panel-sub">先建立判断顺序，再处理安装与细节。</p>
+        <ul class="timeline">
+          <li class="accent">
+            <span class="step-no">01</span>
+            <h3>先确认自己的生活频率</h3>
+            <p>轻度网页阅读、远程办公、媒体内容、多人共用，各自对应的额度感完全不同。</p>
+          </li>
+          <li>
+            <span class="step-no">02</span>
+            <h3>在套餐之间做减法</h3>
+            <p>先排除明显过高的配置，再比较每月额度、设备上限与附加服务，选择会更清醒。</p>
+          </li>
+          <li>
+            <span class="step-no">03</span>
+            <h3>看设备数，不只看套餐名</h3>
+            <p>一个人和一家人的使用场景不同，支持同时在线的终端数量往往比名称更值得优先看。</p>
+          </li>
+          <li>
+            <span class="step-no">04</span>
+            <h3>登录后台寻找当前入口</h3>
+            <p>客户端版本、导入说明、更新公告通常都集中在自助区域；先看后台，再看第三方页面。</p>
+          </li>
+          <li>
+            <span class="step-no">05</span>
+            <h3>把疑问归档到答案里</h3>
+            <p>关于流量、设备、节点说明、下载入口的问题，可先留在常见问题部分，带着线索再处理。</p>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="usage">
+      <div class="section-head">
+        <div>
+          <span class="section-label">使用说明</span>
+          <h2 class="section-title">先选对档位，再处理登录细节</h2>
+        </div>
+        <p>
+          使用流程本身不复杂，真正容易卡住的是选择阶段。把额度、设备、场景分开处理，能减少很多无谓尝试。下面四个步骤不是硬性命令，更像一张随手可看的核对单。
+        </p>
+      </div>
+
+      <div class="usage-grid">
+        <article class="card accent-card">
+          <span class="card-index">步骤一</span>
+          <h3>选择套餐</h3>
+          <p>
+            如果只在自己的一两台设备上轻中度使用，基础档更便于控制成本。若设备数增加、对内容源或工单响应更在意，旗舰档的对照价值才明显。团队档则更适合更复杂的共享结构。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-index">步骤二</span>
+          <h3>确认数量</h3>
+          <p>
+            先数一数字段里的终端：手机、电脑、平板、盒子是否经常同时在线。很多选择上的犹豫，不是因为套餐不好，而是低估了家里设备数量的增长速度。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-index">步骤三</span>
+          <h3>查当前版本</h3>
+          <p>
+            在品牌可见后台、账户自助区或正式公告里查看适配说明。没有统一入口时，不要从陌生页面随意下载；先确认来源，再安装。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-index">步骤四</span>
+          <h3>保留使用记录</h3>
+          <p>
+            第一次配置时，记下自己选择的套餐、终端数和大致用途。后续如果流量或设备数量不够，这张小记录会比临时猜测更有依据。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="plans">
+      <div class="section-head">
+        <div>
+          <span class="section-label">套餐参考</span>
+          <h2 class="section-title">三档配置，不是一句广告能收束</h2>
+        </div>
+        <p>
+          套餐差异通常落在四件事上：每月可用额度、同时在线设备数、节点层级与附加支持。基础、旗舰与团队之间不是简单的高低排列，而是面向不同密度的使用结构。
+        </p>
+      </div>
+
+      <p class="plan-intro">
+        以下为可见配置参考：价格为参考价，功能表述保持与可见资料一致；实际页面若出现更新，请以品牌后台展示为准。
+      </p>
+
+      <div class="plan-grid">
+        <article class="plan-card">
+          <span class="tag">常见起点</span>
+          <strong class="plan-name">基础版</strong>
+          <span class="plan-sub">适合单一设备或轻度连续使用，先看额度是否够用。</span>
+
+          <div class="price-block">
+            <strong class="price">¥15/月</strong>
+            <span class="price-year">按年付参考价：¥150/年</span>
+          </div>
+
+          <span class="feature-title">配置要点</span>
+          <ul class="feature-list">
+            <li>每月 100GB 流量额度。</li>
+            <li>支持 3 台设备同时在线。</li>
+            <li>解锁基础流媒体使用范围。</li>
+            <li>普通线路节点池。</li>
+            <li>适合先入门、先观察使用量的状态。</li>
+          </ul>
+
+          <div class="plan-foot">
+            如果只是日常浏览、少量媒体内容和一两台设备轮替使用，基础版的阅读成本相对更轻。
+          </div>
+        </article>
+
+        <article class="plan-card recommended">
+          <span class="tag accent">推荐对照</span>
+          <strong class="plan-name">旗舰版</strong>
+          <span class="plan-sub">在基础档上提高额度、设备数与支持层级，更适合作为主要个人配置。</span>
+
+          <div class="price-block">
+            <strong class="price">¥35/月</strong>
+            <span class="price-year">按年付参考价：¥350/年</span>
+          </div>
+
+          <span class="feature-title">配置要点</span>
+          <ul class="feature-list">
+            <li>每月 300GB 流量额度。</li>
+            <li>支持 5 台设备同时在线。</li>
+            <li>全节点原生流媒体解锁范围。</li>
+            <li>IPLC 专线游戏路由优化。</li>
+            <li>7x24 优先工单支持。</li>
+          </ul>
+
+          <div class="plan-foot">
+            当同时在线设备超过两三台，或对工单响应、更丰富节点范围有需求时，旗舰版与基础版的差别更容易感知。
+          </div>
+        </article>
+      </div>
+
+      <div class="team-note">
+        <div class="team-summary">
+          <span class="section-label">补充</span>
+          <h3>团队版</h3>
+          <p>
+            当设备数量进入两位数，或需要更明确的共享管理时，团队版与个人档已经不再只是“多买一点额度”，而更像是另一套支持结构。
+          </p>
+        </div>
+
+        <article class="plan-card team-card">
+          <span class="tag">小团队</span>
+          <strong class="plan-name">团队版</strong>
+          <span class="plan-sub">面向多终端、高共享与更有定制需求的使用结构。</span>
+
+          <div class="price-block">
+            <strong class="price">¥85/月</strong>
+            <span class="price-year">按年付参考价：¥850/年</span>
+          </div>
+
+          <span class="feature-title">配置要点</span>
+          <ul class="feature-list">
+            <li>每月 1000GB 流量额度。</li>
+            <li>支持 20 台设备同时在线。</li>
+            <li>VIP 专属高带宽节点。</li>
+            <li>支持企业定制路由：</li>
+            <li>专属客户经理服务。</li>
+          </ul>
+
+          <div class="plan-foot">
+            家庭用户也能使用团队档，但若终端数量明显不足，资源冗余感会更明显。它更适合有明确共享规模、希望保留升级余量的小团队。
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="clients">
+      <div class="section-head">
+        <div>
+          <span class="section-label">客户端说明</span>
+          <h2 class="section-title">下载之前，先确认来源是否值得信任</h2>
+        </div>
+        <p>
+          客户端入口最容易踩坑，不是安装难，而是版本混在一起后，用户很难分清自己拿到的是不是当前可用版本。对没有可靠链接的信息，这里不替代品牌补造下载地址。
+        </p>
+      </div>
+
+      <div class="client-grid">
+        <article class="card accent-card">
+          <span class="card-index">获取顺序</span>
+          <h3>先看后台，再看公告</h3>
+          <p>
+            建议从账户自助区、正式公告或当前可见服务页寻找适配说明。若资料里没有给出可靠地址，本页不提供伪造下载链接，只保留安全判断顺序。
+          </p>
+          <div class="answer-line">当前可见资料未提供可靠客户端下载地址。</div>
+        </article>
+
+        <article class="card">
+          <span class="card-index">安装提醒</span>
+          <h3>安装前核对版本与终端</h3>
+          <p>
+            不同终端对应不同客户端包，桌面端、移动端、路由器侧的界面与配置方式可能不一致。安装前看清终端范围，比凭印象选择文件更省时间。
+          </p>
+          <div class="answer-line">未明确具体终端适配时，先保守选择最常见终端。</div>
+        </article>
+
+        <article class="card">
+          <span class="card-index">更新处理</span>
+          <h3>遇到问题先回退信息</h3>
+          <p>
+            如果升级后出现配置变化，先保留原来的配置文件或截图，再决定是否需要重新导入。记录变化，通常比反复重装更快找回状态。
+          </p>
+          <div class="answer-line">不承诺兼容范围；资料未明确时以实际后台提示为准。</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-head">
+        <div>
+          <span class="section-label">常见疑问</span>
+          <h2 class="section-title">把模糊的话翻译成下一步</h2>
+        </div>
+        <p>
+          以下问答按主题整理，尽量用对话气泡的形式还原常见提问方式。这里只做信息梳理，不替代品牌正式说明，也不替缺失资料补写答案。
+        </p>
+      </div>
+
+      <div class="faq-layout">
+        <aside class="faq-note">
+          <h3>阅读方式</h3>
+          <p>
+            如果你正在选套餐，先看“套餐与流量”；如果已经准备安装，再看“客户端与设备”。每个问题都尽量只回答已经能确认的部分，剩余空白留给更可靠说明。
+          </p>
+        </aside>
+
+        <div class="faq-group-list">
+          <article class="faq-topic">
+            <h3>套餐与流量</h3>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                每月额度是怎么被使用的？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                参考配置中的“每月 100GB / 300GB / 1000GB”更像总可用额度的提示，而不是逐条规则说明。具体如何按自然月重置、是否区分不同用途，应以后台明细为准。本页不建议在缺少明确资料时自行推算。
+              </div>
+            </div>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                基础版和旗舰版到底差在哪里？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                最直接的区别有三处：每月额度从 100GB 到 300GB，设备数从 3 台到 5 台，同时旗舰版包含更高层级节点支持、IPLC 专线游戏路由优化与 7x24 优先工单。如果你更在意工单响应和范围选择，旗舰版的差别会更直接。
+              </div>
+            </div>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                年付参考价只是把月付乘以十二吗？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                可见资料中，基础版年付参考价为 ¥150/年，低于连续十二个月的 180 元；旗舰版为 ¥350/年，低于 420 元；团队版为 ¥850/年，低于 1020 元。这里强调的是“参考价关系”，不等于任何固定促销承诺。
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-topic">
+            <h3>设备与使用</h3>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                “支持几台设备同时在线”里，路由器算不算一台？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                这取决于具体部署方式和终端统计口径。参考页只写明了同时在线设备数，没有补充路由器、网关或分端口的计算方式。在没有进一步说明时，建议先把常见终端控制在额度以内，避免边用边猜。
+              </div>
+            </div>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                家庭共用和团队共用有区别吗？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                区别不一定来自身份，而来自规模。如果终端数量少、使用习惯相似，基础或者旗舰档就可能够用；如果多终端常在线、还要预留管理弹性，团队档的 20 台上限与更高额度会更容易承接。
+              </div>
+            </div>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                能提前知道自己选哪档吗？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                可以先用一个简单办法：记录最近一周里，通常有几台设备同时在用，以及是否有大量媒体流或长时间在线场景。若设备数长期贴近上限，或者月度用量明显靠近边界，选择更高一档会更稳妥。
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-topic">
+            <h3>客户端与资料</h3>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                这里为什么没有给出下载地址？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                因为当前输入资料里没有可靠来源，不能为了页面完整而伪造链接。稳妥做法是优先寻找品牌正式入口、账户自助页面或明确的版本公告，避免从未经验证渠道下载。
+              </div>
+            </div>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                没有看到节点列表，怎么办？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                本页可见资料没有提供节点清单、数量说明或区域分布，因此无法在这里补写。若节点范围是决策重点，建议先保留该疑问，等到能查看更详细信息后再判断。
+              </div>
+            </div>
+
+            <div class="chat">
+              <div class="bubble bubble-q">
+                <strong>问</strong>
+                能从这里确认退款、日志或兼容性吗？
+              </div>
+              <div class="bubble bubble-a">
+                <strong>答</strong>
+                不能。输入资料没有给出这些政策细节，所以本页不做任何推断，也不把一般行业习惯当作品牌事实。涉及正式条款、数据记录或兼容声明时，仍应回到更可靠的说明来源。
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="final" id="closing">
+      <div>
+        这一页不是宣传口号，更像一篇给初次使用者看的路径说明。彼岸云(Beyond) 的可见配置可以被认真阅读、比较和记录；凡资料没有说清的部分，也应当保持诚实，不把空白自动填补成答案。
+      </div>
+      <a class="back-link" href="#top">回到首屏路径</a>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="底部文字导航">
+    <div class="bottom-nav-inner">
+      <a href="#path-section">路径</a>
+      <a href="#usage">使用</a>
+      <a href="#plans">套餐</a>
+      <a href="#clients">资源篮</a>
+      <a href="#faq">疑问</a>
+    </div>
+  </nav><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
